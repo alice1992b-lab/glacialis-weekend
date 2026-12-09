@@ -1,0 +1,1 @@
+Caricare index.html, logo.webp ed events.json nella root del repository glacialis-weekend. Attivare Pages da main / root. Aggiornare events.json ogni settimana: periodo, dal, al (AAAA-MM-GG), eventi. Tema natale oppure blu. Gli eventi iniziali sono una selezione precedente non riverificata: controllare date e distanze prima di pubblicare. Il widget rilegge i dati ogni minuto.

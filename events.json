@@ -1,0 +1,71 @@
+{
+  "titolo": "Weekend nei dintorni",
+  "periodo": "12–13 dicembre 2026",
+  "dal": "2026-12-09",
+  "al": "2026-12-13",
+  "tema": "natale",
+  "secondi": 15,
+  "nota": "Programma da verificare • Villa Bartolomea e dintorni",
+  "eventi": [
+    {
+      "data": "12–13 DIC",
+      "comune": "Montagnana",
+      "evento": "Mercatini di Natale"
+    },
+    {
+      "data": "12–13 DIC",
+      "comune": "Cologna Veneta",
+      "evento": "Festa del Mandorlato"
+    },
+    {
+      "data": "12–13 DIC",
+      "comune": "Ostiglia",
+      "evento": "Natale e pattinaggio"
+    },
+    {
+      "data": "12–13 DIC",
+      "comune": "Melara",
+      "evento": "Illuminiamo Melara"
+    },
+    {
+      "data": "12 DIC",
+      "comune": "Legnago",
+      "evento": "Babbi Natale itineranti"
+    },
+    {
+      "data": "12 DIC",
+      "comune": "Veronella",
+      "evento": "Mattoncini di Natale"
+    },
+    {
+      "data": "12 DIC",
+      "comune": "Badia Polesine",
+      "evento": "Laboratorio Natale Pop-Up"
+    },
+    {
+      "data": "12 DIC",
+      "comune": "Arcole",
+      "evento": "Festa di Santa Lucia"
+    },
+    {
+      "data": "13 DIC",
+      "comune": "Badia Polesine",
+      "evento": "Mostra dei presepi"
+    },
+    {
+      "data": "13 DIC",
+      "comune": "Nogara",
+      "evento": "Festa della Luce"
+    },
+    {
+      "data": "12 DIC",
+      "comune": "Legnago",
+      "evento": "Natale in Swing"
+    },
+    {
+      "data": "13 DIC",
+      "comune": "Legnago",
+      "evento": "Arte Dance Christmas"
+    }
+  ]
+}
