@@ -1,71 +1,59 @@
 {
   "titolo": "Weekend nei dintorni",
-  "periodo": "12–13 dicembre 2026",
-  "dal": "2026-12-09",
-  "al": "2026-12-13",
+  "periodo": "19–20 dicembre 2026",
+  "dal": "2026-12-14",
+  "al": "2026-12-20",
   "tema": "natale",
   "secondi": 15,
-  "nota": "Villa Bartolomea e dintorni",
+  "nota": "Villa Bartolomea e dintorni • Programmi soggetti a variazioni",
   "eventi": [
     {
-      "data": "12–13 DIC",
+      "data": "19 DIC",
+      "comune": "Cadeglioppi",
+      "evento": "Canto di Natale",
+      "fonte": "https://www.prolocobassoveronese.it/prossimi-eventi"
+    },
+    {
+      "data": "19–20 DIC",
+      "comune": "San Pietro di Morubio",
+      "evento": "Mostra dei presepi",
+      "fonte": "https://www.prolocobassoveronese.it/prossimi-eventi"
+    },
+    {
+      "data": "19–20 DIC",
       "comune": "Montagnana",
-      "evento": "Mercatini di Natale"
+      "evento": "Mercatini di Natale",
+      "fonte": "https://buzzeventmap.com/eventi/padova/montagnana/mercatini"
     },
     {
-      "data": "12–13 DIC",
-      "comune": "Cologna Veneta",
-      "evento": "Festa del Mandorlato"
+      "data": "19–20 DIC",
+      "comune": "Bovolone",
+      "evento": "Villaggio di Natale",
+      "fonte": "https://www.prolocobassoveronese.it/prossimi-eventi"
     },
     {
-      "data": "12–13 DIC",
-      "comune": "Ostiglia",
-      "evento": "Natale e pattinaggio"
+      "data": "20 DIC",
+      "comune": "Villa Bartolomea",
+      "evento": "Natale in piazza",
+      "fonte": "https://www.prolocobassoveronese.it/prossimi-eventi"
     },
     {
-      "data": "12–13 DIC",
-      "comune": "Melara",
-      "evento": "Illuminiamo Melara"
-    },
-    {
-      "data": "12 DIC",
+      "data": "20 DIC",
       "comune": "Legnago",
-      "evento": "Babbi Natale itineranti"
+      "evento": "Mostra dei presepi",
+      "fonte": "https://www.prolocobassoveronese.it/prossimi-eventi"
     },
     {
-      "data": "12 DIC",
-      "comune": "Veronella",
-      "evento": "Mattoncini di Natale"
-    },
-    {
-      "data": "12 DIC",
+      "data": "20 DIC",
       "comune": "Badia Polesine",
-      "evento": "Laboratorio Natale Pop-Up"
+      "evento": "Mercatino di Natale • 9–19",
+      "fonte": "https://veneto.piazzainfesta.it/badia-polesine/mercatino-di-natale-114845"
     },
     {
-      "data": "12 DIC",
-      "comune": "Arcole",
-      "evento": "Festa di Santa Lucia"
-    },
-    {
-      "data": "13 DIC",
-      "comune": "Badia Polesine",
-      "evento": "Mostra dei presepi"
-    },
-    {
-      "data": "13 DIC",
-      "comune": "Nogara",
-      "evento": "Festa della Luce"
-    },
-    {
-      "data": "12 DIC",
-      "comune": "Legnago",
-      "evento": "Natale in Swing"
-    },
-    {
-      "data": "13 DIC",
-      "comune": "Legnago",
-      "evento": "Arte Dance Christmas"
+      "data": "20 DIC",
+      "comune": "Montagnana",
+      "evento": "Mercato dell’antiquariato",
+      "fonte": "https://buzzeventmap.com/eventi/padova/montagnana/mercatini"
     }
   ]
 }
